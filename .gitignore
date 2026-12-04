@@ -4,5 +4,14 @@ coverage
 *.log
 .DS_Store
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+credentials.json
+service-account*.json
 .vscode
 .idea

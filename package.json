@@ -63,5 +63,9 @@
     "typescript": "^5.7.2",
     "vitest": "5.0.3",
     "zod": "4.6.6"
+  },
+  "overrides": {
+    "ajv": "^8.18.0",
+    "cross-spawn": "^7.1.0"
   }
 }
