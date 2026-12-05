@@ -63,6 +63,12 @@ const vulnerablePackages: VulnerablePackage[] = [
     lockfilesCovered: ['package-lock.json'],
   },
   {
+    packageName: 'cross-spawn',
+    vulnerableFrom: '0.0.0',
+    patchedVersion: '7.1.0',
+    lockfilesCovered: ['package-lock.json'],
+  },
+  {
     packageName: 'fast-uri',
     vulnerableFrom: '3.0.0',
     patchedVersion: '3.1.7',
