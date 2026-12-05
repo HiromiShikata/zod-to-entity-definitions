@@ -169,6 +169,8 @@ function parseProperty(fieldName: string, fieldSchema: z.ZodTypeAny): EntityProp
       isReference: true,
       name: fieldName,
       targetEntityDefinitionName: targetEntityName,
+      isArray,
+      targetColumn: refMetadata.targetColumn,
       isUnique: isUniqueField,
       isNullable,
     };

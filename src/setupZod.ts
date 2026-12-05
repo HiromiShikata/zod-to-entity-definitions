@@ -34,19 +34,37 @@ declare module 'zod' {
 
 // Implement the methods on ZodType prototype
 z.ZodType.prototype.pk = function () {
-  this[PK_SYMBOL] = true;
-  return this;
+  const next = this.clone();
+  copyMetadata(this, next);
+  next[PK_SYMBOL] = true;
+  return next;
 };
 
 z.ZodType.prototype.unique = function () {
-  this[UNIQUE_SYMBOL] = true;
-  return this;
+  const next = this.clone();
+  copyMetadata(this, next);
+  next[UNIQUE_SYMBOL] = true;
+  return next;
 };
 
 z.ZodType.prototype.ref = function (targetEntity: z.ZodTypeAny, targetColumn = 'id') {
-  this[REF_SYMBOL] = { targetEntity, targetColumn };
-  return this;
+  const next = this.clone();
+  copyMetadata(this, next);
+  next[REF_SYMBOL] = { targetEntity, targetColumn };
+  return next;
 };
+
+function copyMetadata(source: z.ZodTypeAny, target: z.ZodTypeAny): void {
+  if (source[PK_SYMBOL] !== undefined) {
+    target[PK_SYMBOL] = source[PK_SYMBOL];
+  }
+  if (source[UNIQUE_SYMBOL] !== undefined) {
+    target[UNIQUE_SYMBOL] = source[UNIQUE_SYMBOL];
+  }
+  if (source[REF_SYMBOL] !== undefined) {
+    target[REF_SYMBOL] = source[REF_SYMBOL];
+  }
+}
 
 /**
  * Helper functions to check metadata

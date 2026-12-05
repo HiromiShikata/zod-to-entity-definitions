@@ -83,6 +83,8 @@ The library extends Zod schemas with the following methods:
 
 Marks a field as the Primary Key.
 
+Returns a new schema instance without mutating the receiver. Existing metadata is preserved when methods are chained.
+
 ```typescript
 id: z.string().pk();
 ```
@@ -90,6 +92,8 @@ id: z.string().pk();
 #### `.unique()`
 
 Marks a field as Unique.
+
+Returns a new schema instance without mutating the receiver. Existing metadata is preserved when methods are chained.
 
 ```typescript
 email: z.string().email().unique();
@@ -101,6 +105,7 @@ Marks a field as a Foreign Key reference to another entity.
 
 - `targetEntity`: Must be a schema created with `entity()`
 - `targetColumn`: Optional, defaults to "id"
+- Returns a new schema instance without mutating the receiver. Existing metadata is preserved when methods are chained.
 
 ```typescript
 companyId: z.string().ref(Company);
@@ -176,6 +181,8 @@ Union type representing different property types:
 - `EntityPropertyDefinitionPrimitive`: boolean, number, string, Date
 - `EntityPropertyDefinitionTypedStruct`: Reference to a struct type
 - `EntityPropertyDefinitionReferencedObject`: Foreign key reference
+
+`EntityPropertyDefinitionReferencedObject` includes `isArray`, indicating whether the reference field is an array, and `targetColumn`, naming the referenced column.
 
 ### EntityRelation
 

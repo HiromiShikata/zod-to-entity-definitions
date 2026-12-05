@@ -47,6 +47,8 @@ export type EntityPropertyDefinitionReferencedObject = {
   isReference: true;
   name: string;
   targetEntityDefinitionName: string;
+  isArray: boolean;
+  targetColumn: string;
   isUnique: boolean;
   isNullable: boolean;
   description?: string;
