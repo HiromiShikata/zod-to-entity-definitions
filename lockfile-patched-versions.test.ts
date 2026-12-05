@@ -65,8 +65,8 @@ const vulnerablePackages: VulnerablePackage[] = [
   {
     packageName: 'cross-spawn',
     vulnerableFrom: '0.0.0',
-    patchedVersion: '7.1.0',
-    lockfilesCovered: ['package-lock.json'],
+    patchedVersion: '7.1.1',
+    lockfilesCovered: ['package-lock.json', 'pnpm-lock.yaml'],
   },
   {
     packageName: 'fast-uri',
@@ -106,7 +106,7 @@ const vulnerablePackages: VulnerablePackage[] = [
   },
 ];
 
-const packageNamesInBothLockfiles = ['handlebars', 'undici', 'vite'];
+const packageNamesInBothLockfiles = ['cross-spawn', 'handlebars', 'undici', 'vite'];
 
 const readLockfile = (lockfileName: LockfileName): string =>
   readFileSync(resolve(__dirname, lockfileName), 'utf-8');
