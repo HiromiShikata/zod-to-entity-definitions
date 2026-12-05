@@ -58,6 +58,8 @@
         "isReference": true,
         "name": "companyId",
         "targetEntityDefinitionName": "Company",
+        "isArray": false,
+        "targetColumn": "id",
         "isUnique": false,
         "isNullable": false
       }
@@ -106,6 +108,8 @@
         "isReference": true,
         "name": "departmentId",
         "targetEntityDefinitionName": "Department",
+        "isArray": false,
+        "targetColumn": "id",
         "isUnique": false,
         "isNullable": false
       },
