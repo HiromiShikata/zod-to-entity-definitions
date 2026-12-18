@@ -47,13 +47,13 @@ const vulnerablePackages: VulnerablePackage[] = [
   {
     packageName: 'vite',
     vulnerableFrom: '8.3.0',
-    patchedVersion: '8.3.3',
+    patchedVersion: '8.3.7',
     lockfilesCovered: ['package-lock.json', 'pnpm-lock.yaml'],
   },
   {
     packageName: 'vite',
     vulnerableFrom: '8.2.0',
-    patchedVersion: '8.2.4',
+    patchedVersion: '8.2.5',
     lockfilesCovered: ['package-lock.json', 'pnpm-lock.yaml'],
   },
   {
