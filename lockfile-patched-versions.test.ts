@@ -33,6 +33,24 @@ const vulnerablePackages: VulnerablePackage[] = [
     lockfilesCovered: ['package-lock.json', 'pnpm-lock.yaml'],
   },
   {
+    packageName: 'semver',
+    vulnerableFrom: '5.0.0',
+    patchedVersion: '5.7.3',
+    lockfilesCovered: ['package-lock.json', 'pnpm-lock.yaml'],
+  },
+  {
+    packageName: 'semver',
+    vulnerableFrom: '6.0.0',
+    patchedVersion: '6.3.2',
+    lockfilesCovered: ['package-lock.json', 'pnpm-lock.yaml'],
+  },
+  {
+    packageName: 'semver',
+    vulnerableFrom: '7.0.0',
+    patchedVersion: '7.8.6',
+    lockfilesCovered: ['package-lock.json', 'pnpm-lock.yaml'],
+  },
+  {
     packageName: 'undici',
     vulnerableFrom: '7.0.0',
     patchedVersion: '7.30.1',
